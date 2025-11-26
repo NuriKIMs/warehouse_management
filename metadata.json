@@ -1,0 +1,7 @@
+{
+  "name": "Code & Touch",
+  "description": "Mobile-first warehouse inventory management system optimized for minimal touch interaction.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
